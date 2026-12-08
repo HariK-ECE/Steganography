@@ -42,7 +42,7 @@ LSB-Image-Steganography/
 - **Compiler:** GCC
 - **Operating System:** Linux / Ubuntu / WSL
 - **Build Tool:** Makefile
-- **Image Format:** 24-bit uncompressed BMP with a standard 54-byte header
+- **Image Format:** 24-bit uncompressed BMP
 - **Concepts:** File Handling, Binary File Operations, Bit Manipulation, Pointers, Structures, Enumerations, Command-Line Arguments and LSB Steganography.
 
 ## ⚙️ How It Works
@@ -292,30 +292,6 @@ diff secret.txt decoded.txt
 ```
 
 If both files contain identical data, the `diff` command produces no output.
-
-## 🖼️ Sample Input and Output
-
-### Original Source Image
-
-![Original Image](beautiful.bmp)
-
-### Secret File
-
-```text
-hello
-```
-
-### Encoded Image
-
-![Stego Image](Stego.bmp)
-
-The encoded image contains the hidden secret message while maintaining nearly the same visual appearance as the original image.
-
-### Decoded Output
-
-```text
-hello
-```
 
 ## ⚠️ Important Notes and Limitations
 
